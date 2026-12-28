@@ -57,7 +57,7 @@ appConfig:
 
 ## Good to know
 
-- **Tested** with Dashy 4.7.0 and 4.10.10 in Microsoft Edge, at desktop and phone sizes. Other versions may need small fixes.
+- **Tested** with Dashy 4.10.10 in Firefox and Microsoft Edge, and with Dashy 4.7.0 in Edge, at desktop and phone sizes. Other versions may need small fixes.
 - **Needs a browser from 2024 or later**, because it uses newer CSS features.
 - **Icon size:** every app icon sits on the same size tile, so Dashy's item size setting changes less than usual.
 - **Status checks:** a service that is down shows an "Offline" label instead of a red dot.
